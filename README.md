@@ -27,6 +27,12 @@ Stack Tecnológico
 	• Hallazgo: El 23.1% de los pedidos (3,755 envíos) llegan tarde con una demora media de ~7 días. Los tres transportistas (United Package, Federal Shipping y Speedy Express) presentan exactamente la misma tasa de retraso (~23%), demostrando que el problema no es externo.
 	• Acción: Auditar el tiempo interno de preparación en almacén (OrderDate vs. ShippedDate) y recalibrar los plazos prometidos (RequiredDate) en rutas internacionales.
 
+Vista Previa del Dashboard (Power BI
+
+![Resumen Ejecutivo](Imagenes/Resumen_Ejecutivo.jpg)
+![Salud de Inventario](Imagenes/Salud_Inventario.jpg)
+![Clientes y Logistica](Imagenes/Clientes_Lgistica.jpg)
+
 Autor
 
 Ing. Edwards Aldana — Análisis de Datos & Business Intelligence
